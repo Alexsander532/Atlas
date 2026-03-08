@@ -10,6 +10,8 @@ import subprocess
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 def get_venv_python():
     """Get the virtual environment Python executable"""
     skill_dir = Path(__file__).parent.parent
